@@ -11,5 +11,5 @@
 </p>
 
 <p align="center">
-  <img src="./assets/contribution-constellation.svg?v=2dba8b9963de9174" width="100%" alt="Stars on a black sky" />
+  <img src="./assets/contribution-constellation.svg?v=6e3f3d2e2ecd8751" width="100%" alt="Stars on a black sky" />
 </p>
